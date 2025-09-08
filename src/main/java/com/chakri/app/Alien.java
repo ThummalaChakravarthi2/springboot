@@ -1,0 +1,13 @@
+package com.chakri.app;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Alien {
+
+	public static void code() {
+		   System.out.println("coding");
+
+	}
+
+}
